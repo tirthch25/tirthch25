@@ -22,12 +22,53 @@
 </p>
 
 <p align="center">
+  <a href="#tech-stack"><strong>Tech Stack</strong></a> ·
   <a href="#live-deployments"><strong>Live Apps</strong></a> ·
   <a href="#project-map"><strong>Project Map</strong></a> ·
   <a href="#featured-projects"><strong>Featured Projects</strong></a> ·
-  <a href="#tech-stack"><strong>Tech Stack</strong></a> ·
   <a href="#more-work"><strong>More Work</strong></a> ·
   <a href="#activity"><strong>Activity</strong></a>
+</p>
+
+</div>
+
+---
+
+## Tech Stack
+
+<div align="center">
+
+### Languages
+<img src="https://skillicons.dev/icons?i=py,ts,js,html,css&amp;theme=dark" height="44" alt="Python, TypeScript, JavaScript, HTML, and CSS logos" />
+
+### AI, ML & Data
+<p>
+  <img src="https://skillicons.dev/icons?i=sklearn,pytorch&amp;theme=dark" height="44" alt="scikit-learn and PyTorch logos" />
+</p>
+<p>
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&amp;logo=pandas&amp;logoColor=white" alt="Pandas" />
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&amp;logo=numpy&amp;logoColor=white" alt="NumPy" />
+  <img src="https://img.shields.io/badge/XGBoost-189AB4?style=for-the-badge" alt="XGBoost" />
+  <img src="https://img.shields.io/badge/NLTK-154F5B?style=for-the-badge" alt="NLTK" />
+  <img src="https://img.shields.io/badge/SHAP-4B5563?style=for-the-badge" alt="SHAP" />
+  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge" alt="Matplotlib" />
+  <img src="https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge" alt="Seaborn" />
+  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&amp;logo=jupyter&amp;logoColor=white" alt="Jupyter" />
+  <img src="https://img.shields.io/badge/Gemini_API-4285F4?style=for-the-badge&amp;logo=googlegemini&amp;logoColor=white" alt="Gemini API" />
+  <img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&amp;logo=ollama&amp;logoColor=white" alt="Ollama" />
+  <img src="https://img.shields.io/badge/SentenceTransformers-FFD21E?style=for-the-badge&amp;logo=huggingface&amp;logoColor=black" alt="SentenceTransformers" />
+  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge" alt="Power BI" />
+</p>
+
+### Apps, Databases, Testing & Cloud
+<p>
+  <img src="https://skillicons.dev/icons?i=fastapi,nextjs,react,tailwind,vite,postgres,sqlite,redis,supabase,docker,vercel,githubactions&amp;theme=dark" height="44" alt="FastAPI, Next.js, React, Tailwind CSS, Vite, PostgreSQL, SQLite, Redis, Supabase, Docker, Vercel, and GitHub Actions logos" />
+</p>
+<p>
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&amp;logo=streamlit&amp;logoColor=white" alt="Streamlit" />
+  <img src="https://img.shields.io/badge/SQLAlchemy-D71F00?style=for-the-badge&amp;logo=sqlalchemy&amp;logoColor=white" alt="SQLAlchemy" />
+  <img src="https://img.shields.io/badge/Celery-37814A?style=for-the-badge&amp;logo=celery&amp;logoColor=white" alt="Celery" />
+  <img src="https://img.shields.io/badge/pytest-0A9EDC?style=for-the-badge&amp;logo=pytest&amp;logoColor=white" alt="pytest" />
 </p>
 
 </div>
@@ -188,47 +229,6 @@ flowchart LR
     </td>
   </tr>
 </table>
-
----
-
-## Tech Stack
-
-<div align="center">
-
-### Languages
-<img src="https://skillicons.dev/icons?i=py,ts,js,html,css&amp;theme=dark" height="44" alt="Python, TypeScript, JavaScript, HTML, and CSS logos" />
-
-### AI, ML & Data
-<p>
-  <img src="https://skillicons.dev/icons?i=sklearn,pytorch&amp;theme=dark" height="44" alt="scikit-learn and PyTorch logos" />
-</p>
-<p>
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&amp;logo=pandas&amp;logoColor=white" alt="Pandas" />
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&amp;logo=numpy&amp;logoColor=white" alt="NumPy" />
-  <img src="https://img.shields.io/badge/XGBoost-189AB4?style=for-the-badge" alt="XGBoost" />
-  <img src="https://img.shields.io/badge/NLTK-154F5B?style=for-the-badge" alt="NLTK" />
-  <img src="https://img.shields.io/badge/SHAP-4B5563?style=for-the-badge" alt="SHAP" />
-  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge" alt="Matplotlib" />
-  <img src="https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge" alt="Seaborn" />
-  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&amp;logo=jupyter&amp;logoColor=white" alt="Jupyter" />
-  <img src="https://img.shields.io/badge/Gemini_API-4285F4?style=for-the-badge&amp;logo=googlegemini&amp;logoColor=white" alt="Gemini API" />
-  <img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&amp;logo=ollama&amp;logoColor=white" alt="Ollama" />
-  <img src="https://img.shields.io/badge/SentenceTransformers-FFD21E?style=for-the-badge&amp;logo=huggingface&amp;logoColor=black" alt="SentenceTransformers" />
-  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge" alt="Power BI" />
-</p>
-
-### Apps, Databases, Testing & Cloud
-<p>
-  <img src="https://skillicons.dev/icons?i=fastapi,nextjs,react,tailwind,vite,postgres,sqlite,redis,supabase,docker,vercel,githubactions&amp;theme=dark" height="44" alt="FastAPI, Next.js, React, Tailwind CSS, Vite, PostgreSQL, SQLite, Redis, Supabase, Docker, Vercel, and GitHub Actions logos" />
-</p>
-<p>
-  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&amp;logo=streamlit&amp;logoColor=white" alt="Streamlit" />
-  <img src="https://img.shields.io/badge/SQLAlchemy-D71F00?style=for-the-badge&amp;logo=sqlalchemy&amp;logoColor=white" alt="SQLAlchemy" />
-  <img src="https://img.shields.io/badge/Celery-37814A?style=for-the-badge&amp;logo=celery&amp;logoColor=white" alt="Celery" />
-  <img src="https://img.shields.io/badge/pytest-0A9EDC?style=for-the-badge&amp;logo=pytest&amp;logoColor=white" alt="pytest" />
-</p>
-
-</div>
 
 ---
 
